@@ -56,7 +56,10 @@
   "gamerpower:3894",
   "gamerpower:2994",
   "dealabs:https://www.dealabs.com/bons-plans/solace-inc-sur-pc-dematerialise-3488759?utm_source=rss&utm_medium=rss&utm_campaign=group-jeux-pc&utm_content=solace-inc-sur-pc-dematerialise-3488759",
-  "epic:soon:72467132b3e742c79481a79eaf6c9acc:2026-12-19T16:00:00+00:00"
+  "epic:soon:72467132b3e742c79481a79eaf6c9acc:2026-12-19T16:00:00+00:00",
+  "dealabs:https://www.dealabs.com/bons-plans/vampire-party-gratuit-sur-pc-dematerialise-steam-3488941?utm_source=rss&utm_medium=rss&utm_campaign=group-jeux-pc&utm_content=vampire-party-gratuit-sur-pc-dematerialise-steam-3488941",
+  "ggdeals:https://gg.deals/freebie/poncles-vampire-party-is-free-to-keep-on-steam-for-a-limited-time/",
+  "steam:5711280"
  ],
  "feeds": [],
  "names": {
@@ -95,6 +98,7 @@
   "breathedge": 1797611145.426506,
   "plateup": 1797611144.4214056,
   "circle empires": 1797611144.8875022,
-  "solace inc": 1797611145.6760228
+  "solace inc": 1797611145.6760228,
+  "vampire party": 1797626527.206358
  }
 }
